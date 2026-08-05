@@ -1,53 +1,103 @@
-# 🌍 PhyStack: Build and Deploy to the Physical World
+# 🌍 PhyStack: Build spaces that care
 
-Welcome to **PhyStack** — the infrastructure layer powering AI and software
-in the physical world.
+**The infrastructure layer for physical AI.**
 
-## 🚀 Why PhyStack?
+PhyStack is the infrastructure layer for physical AI, the system of record for the real world. One platform to deploy intelligence to any device, from a sensor to a robot, connect every system in a space, and give humans and agents a way to act on it.
 
-The digital world moves fast. The **real world** — intersections, farmlands,
-ports, cities, and stores — has been left behind. We're closing that gap.
+## 🚀 Why build on PhyStack?
 
-PhyStack is the AWS of the physical world: a scalable, developer-first
-platform that turns edge devices into intelligent systems. Whether you're
-deploying to a kiosk, a Jetson-powered sensor rig, or a rugged industrial
-panel, PhyStack takes you from proof-of-concept to production **in days,
-not months**.
+The few who deploy physical AI today stitch together point solutions: one vendor for the edge OS, another for fleet, a third for analytics, a fourth for device control. Each speaks a different protocol. Each has its own dashboard.
 
-## 🧠 What you can build
+**We fix that with:**
 
-- AI-powered kiosks, terminals, and signage
-- On-device inference workflows for smart cities, agriculture, and logistics
-- Real-time edge apps for predictive maintenance, public safety, and
-  computer vision
-- Device fleet management — provisioning, configuration, and monitoring
-  at scale
-- Hybrid deployments with optional cloud sync — **offline-first,
-  fail-safe always**
+1. 🧬 **Edge-native OS (PhyOS)** with OTA + GPU
+2. 👯 **Digital twins + MCP** for real-world context
+3. 🛠️ **One CLI, API, and Console** to manage it all
+4. 📡 **Built-in signals + remote ops**
+5. 🔐 **Secure, compliant, multi-region data**
 
-## ⚙️ What makes PhyStack different
+## 🧩 Core concepts
 
-✅ **Infra-first** — built from the ground up for Jetson, Intel, and ARM
-✅ **Edge-native** — local-first compute for low latency, privacy, and resilience
-✅ **Developer-centric** — SDKs, CLI, visual workflows, and reusable app templates
-✅ **Scalable** — from a single device to thousands; one codebase, many deployments
-✅ **Mission-critical** — built to run where cloud connectivity fails and uptime matters
+PhyStack is everything you need to build for the real world. As easily as you build for the web.
 
-## 🔧 Components
+### 💻 PhyOS
 
-- **PhyOS** — edge-native operating system supporting containerized
-  deployments, OTA updates, and secure app orchestration
-- **Developer Console** — frictionless onboarding, billing, and app management
-- **Reusable pipelines** — Detection → Trigger → UI → Action,
-  pluggable across use cases
+Runs on Intel, ARM, or custom hardware. A secure, GPU-accelerated container OS with OTA updates and built-in failover — perfect for edge AI, high-performance logic, and hardware control.
+
+### ☁️ Phyhub
+
+Your cloud-native backend. It manages digital twins, streams real-time data, powers ML pipelines, and handles everything from identity to products, checkout, and media.
+
+### 📡 Signals & Spaces
+
+Signals track every event, drive analytics, and fine-tune your models. Spaces map your environment from region to room, so you can target content, apply permissions, and generate rich reporting.
+
+### 🔌 Peripherals
+
+Doors, cameras, printers, sensors, etc — all become controllable through simple APIs and digital twin models. Your apps interact with them just like software objects.
+
+### 🧰 Developer toolkit
+
+It's all tied together by a complete toolkit for developers: use the CLI, REST API, drop-in SDKs, the intuitive Console UI, or connect agentic workflows via the MCP server.
+
+## ⚡ Quickstart for developers
+
+Build your first edge app in **less than 10 minutes:**
+
+```bash
+# Scaffold your edge app
+phy app create
+
+# Deploy to a local VM for testing (or connect a device)
+sudo phy vm create
+sudo phy vm start <vm-name>
+
+# Push and register your app
+phy app deploy <device-name>
+
+# Connect to your device or VM shell
+phy dev shell <device-name>
+```
+
+From here, you can iterate, publish new versions, and deploy at scale — all from the CLI or Console.
+
+👉 Want the full walkthrough? Check out the complete [Edge App tutorial](https://build.phystack.com/tutorials/build-your-first-edge-app).
+
+## 🤖 Edge AI
+
+- **Deploy AI models to edge devices.** Go from prototype to live edge inference in minutes.
+- **Run inference and stream analytics.** Manage your entire model lifecycle right from PhyStack.
+- **CLI and SDK support.** Automate deployments, scaffold apps, upload models, and bind to devices with Node or Python.
+- **Roll out to thousands of devices.** PhyStack handles orchestration, health checks, rollbacks, and fleet scaling.
+- **Build adaptive edge apps.** Use MCP to make your models environment-aware and responsive to real-world signals.
+- **Install and manage via Console or CLI.** Keep full control over where and how your apps run.
+
+## 🔐 Data, security & compliance
+
+- **End-to-end encrypted.** Data is secure in transit and at rest (WSS, HTTPS).
+- **Anonymized user IDs.** Easy consent management and withdrawals.
+- **Global data residency.** Choose where your data lives: EU, US, AU, IN, UAE.
+- **Signed containers with RBAC.** Secure deployments and role-based access.
+- **ISO 27001 certified.** Independently audited security and privacy management.
+- **Firewall and threat detection.** Azure WAF, IDPS, and Sentinel SIEM.
+- **Outbound-only networking.** One port to whitelist, secure by default.
+
+## 🏁 Ready to build?
+
+It only takes a few steps to get up and running with PhyStack:
+
+1. **[Set up your tenant](https://build.phystack.com/getting-started/tenant-setup)** — register your tenant and create your user account.
+2. **[Prepare your dev environment](https://build.phystack.com/getting-started/dev-environment-setup)** — install the CLI and connect to your tenant.
+3. **[Provision your first device](https://build.phystack.com/getting-started/device-setup)** — install PhyOS on your hardware and connect your device.
+
+Then head to our tutorials to deploy your first edge app, screen app, or connect them into a complete real-world experience.
 
 ## 🛍️ Built on PhyStack
 
-Looking for production retail software running on this stack? See
-**[PhyGrid](https://github.com/phygrid)** — queue management, checkout,
-product catalog, and customer engagement for retailers and travel retail.
+Looking for production retail software running on this stack? See [PhyGrid](https://phygrid.com) — queue management, checkout, product catalog, and customer engagement for retailers and travel retail.
 
----
+## 📚 Learn more
 
-**Let's build the real-world stack together.**
-Because the future doesn't just live in the cloud — it moves through the world.
+- 📖 [Developer docs](https://build.phystack.com) · [Console guide](https://learn.phystack.com)
+- 🐦 [X](https://x.com/phystack) · 💼 [LinkedIn](https://www.linkedin.com/company/phystack) · ▶️ [YouTube](https://www.youtube.com/@phystack) · 📸 [Instagram](https://www.instagram.com/phystack)
+- 💬 Questions? [hello@phystack.com](mailto:hello@phystack.com)
