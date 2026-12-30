@@ -24,7 +24,7 @@ PhyStack is everything you need to build for the real world. As easily as you bu
 
 Runs on Intel, ARM, or custom hardware. A secure, GPU-accelerated container OS with OTA updates and built-in failover — perfect for edge AI, high-performance logic, and hardware control.
 
-### Phyhub
+### PhyHub
 
 Your cloud-native backend. It manages digital twins, streams real-time data, powers ML pipelines, and handles everything from identity to products, checkout, and media.
 
@@ -34,7 +34,7 @@ Signals track every event, drive analytics, and fine-tune your models. Spaces ma
 
 ### Peripherals
 
-Doors, cameras, printers, sensors, etc — all become controllable through simple APIs and digital twin models. Your apps interact with them just like software objects.
+Doors, cameras, printers, sensors, etc. — all become controllable through simple APIs and digital twin models. Your apps interact with them just like software objects.
 
 ### Developer toolkit
 
@@ -94,12 +94,12 @@ Then head to our tutorials to deploy your first edge app, screen app, or connect
 
 ## Built on PhyStack
 
-Looking for production retail software running on this stack? See [PhyGrid](https://phygrid.com) 
+Looking for production retail software running on this stack? See [PhyGrid](https://phygrid.com):
 
 - queue management
 - self checkout
 - product catalog
-- customer engagement for retailers and travel retail.
+- customer engagement for retailers and travel retail
 - and more...
 
 ## Learn more
@@ -114,5 +114,6 @@ Looking for production retail software running on this stack? See [PhyGrid](http
 - [YouTube](https://www.youtube.com/@phystack)
 - [Instagram](https://www.instagram.com/phystack)
 
-### Questions 
-[hello@phystack.com](mailto:hello@phystack.com)
+### Questions & Security
+- General inquiries: [hello@phystack.com](mailto:hello@phystack.com)
+- Security vulnerabilities: see our [Security Policy](https://github.com/phystack/.github/blob/main/SECURITY.md) or email [security@phystack.com](mailto:security@phystack.com)
